@@ -47,12 +47,12 @@ export const site = {
     portrait: "/images/profile.webp", // original photo, used in About
   },
 
-  // CV — place your PDF at /public/resume/jahanzaib-cv.pdf
-  resumePath: "/resume/jahanzaib-cv.pdf",
-  resumeFileName: "Muhammad-Jahanzaib-Irshad-CV.pdf",
+  // Resume PDF in /public/resume (replace the file to update it)
+  resumePath: "/resume/muhammad-jahanzaib-resume.pdf",
+  resumeFileName: "Muhammad-Jahanzaib-Resume.pdf",
 
   // Public URL once deployed (used for SEO / Open Graph). Update after deploying.
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://jahanzaib.dev",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://muhammadjahanzaibirshad.vercel.app",
 
   // SEO
   seoName: "Muhammad Jahanzaib Irshad", // spelling used in search titles

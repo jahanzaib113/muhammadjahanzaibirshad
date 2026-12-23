@@ -1,12 +1,7 @@
-PUT YOUR CV HERE
+The resume that the "Download CV" buttons serve:
 
-  File name:  jahanzaib-cv.pdf
-  Full path:  public/resume/jahanzaib-cv.pdf   (this folder)
+  public/resume/muhammad-jahanzaib-resume.pdf
 
-The site checks for this file when it builds:
-- If it exists, every CV button ("Download CV" in the navbar, hero, About and
-  mobile menu) downloads it, and a "Preview CV" button appears in About.
-- If it is missing, the buttons read "Request my CV" and open the contact form
-  with the subject pre-filled. No link points to a file that doesn't exist.
-
-After adding the file, rebuild/redeploy (npm run build, or push to Vercel).
+To update it, replace this file with a new PDF of the same name and push
+to GitHub. Vercel redeploys automatically in about a minute.
+(The file name and path are set in config/site.js -> resumePath.)
