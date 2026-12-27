@@ -31,7 +31,7 @@ export const metadata = {
     default: site.seoTitle,
     template: `%s | ${site.seoName}`,
   },
-  applicationName: `${site.shortName}.dev`,
+  applicationName: site.seoName,
   description: site.description,
   keywords: [
     "Full Stack Developer", "React Developer", "Next.js Developer", "Node.js",
@@ -45,7 +45,7 @@ export const metadata = {
     url: "/",
     title: site.seoTitle,
     description: site.description,
-    siteName: `${site.shortName}.dev`,
+    siteName: site.seoName,
     locale: "en_US",
   },
   twitter: {

@@ -17,7 +17,7 @@ export default function OgImage() {
         }}
       >
         <div style={{ display: "flex", fontSize: 28, color: "#a5f3fc", marginBottom: 24 }}>
-          {site.logo.text + site.logo.suffix}
+          {site.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
         </div>
         <div style={{ display: "flex", fontSize: 76, fontWeight: 700, lineHeight: 1.02, letterSpacing: -2, maxWidth: 900 }}>
           {site.name}
